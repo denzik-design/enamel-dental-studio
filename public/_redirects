@@ -1,10 +1,9 @@
-# Cloudflare Pages Redirects for Enamel Dental Studio
-# Canonical URL normalization (non-www -> apex https://enameldentalstudio.pk)
+# Cloudflare Workers Static Assets & Pages Redirects for Enamel Dental Studio
+# Note: Only relative source paths are allowed in Workers Assets _redirects.
+# Configure www -> apex (https://enameldentalstudio.pk) via Cloudflare Redirect Rules.
 
-https://www.enameldentalstudio.pk/* https://enameldentalstudio.pk/:splat 301!
 /home / 301
-/index.html / 301
-/contact-us /#contact 301
+/contact-us /#appointment 301
 /services /#treatments 301
 /treatments /#treatments 301
 /book /#appointment 301
