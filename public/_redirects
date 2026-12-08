@@ -1,0 +1,10 @@
+# Cloudflare Pages Redirects for Enamel Dental Studio
+# Canonical URL normalization (non-www -> apex https://enameldentalstudio.pk)
+
+https://www.enameldentalstudio.pk/* https://enameldentalstudio.pk/:splat 301!
+/home / 301
+/index.html / 301
+/contact-us /#contact 301
+/services /#treatments 301
+/treatments /#treatments 301
+/book /#appointment 301

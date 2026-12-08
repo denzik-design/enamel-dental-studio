@@ -1,0 +1,33 @@
+/* Self-Hosted Font Subset Drop-in Sheet
+ *
+ * Enamel Dental Studio loads a single deduplicated Google Fonts request for
+ * Cormorant Garamond (500, 600, 700) and Manrope (400, 500, 600, 700) with
+ * font-display: swap (no duplicate &lang=de requests).
+ *
+ * To move 100% self-hosted on Cloudflare Edge:
+ * 1. Place latin WOFF2 subsets in /public/assets/fonts/:
+ *    - cormorant-garamond-v16-latin-600.woff2
+ *    - cormorant-garamond-v16-latin-700.woff2
+ *    - manrope-v15-latin-400.woff2
+ *    - manrope-v15-latin-500.woff2
+ *    - manrope-v15-latin-600.woff2
+ * 2. Uncomment the @font-face rules below and remove the external <link> in index.html.
+ */
+
+/*
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/assets/fonts/cormorant-garamond-v16-latin-600.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/assets/fonts/manrope-v15-latin-400.woff2') format('woff2');
+}
+*/
